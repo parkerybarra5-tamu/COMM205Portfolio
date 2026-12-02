@@ -270,7 +270,7 @@
             color: var(--muted);
             font-size: 0.95rem;
             margin-bottom: 1rem;
-            flex-grow: 1;
+            
         }
 
         /* Grouped Slide/PDF Footer inside the Card */
@@ -340,6 +340,46 @@
             padding: 1rem 1.25rem;
             border-radius: 8px;
         }
+
+        /* Key Points List inside Cards */
+        .key-list-title {
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--primary);
+            margin-bottom: 0.4rem;
+        }
+
+        .key-list {
+            list-style: none;
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 0.75rem 1rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .key-point,
+        .key-list li {
+            position: relative;
+            padding-left: 1.1rem;
+            font-size: 0.88rem;
+            color: var(--text);
+            line-height: 1.45;
+        }
+
+        .key-point::before,
+        .key-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: 700;
+        }
     </style>
 </head>
 
@@ -368,9 +408,13 @@
 
     <header>
         <h1>Communication Portfolio</h1>
+
+        <img src="public/files/image.jpg" width="100" height="100">
         <p>Hi, I'm Parker Ybarra, a Computer Science student at Texas A&M University passionate about software
-            engineering, machine learning, and computer vision. This portfolio highlights my work from my communication
+            engineering, machine learning, and computer vision. This portfolio highlights my work from my
+            communication
             class and demonstrates how clear, structured communication complements technical engineering.</p>
+
     </header>
 
     <main>
@@ -390,12 +434,30 @@
                         <span class="badge">Presentation 01</span>
                         <h3>Carbohydrate Speech</h3>
                         <p>Slides and speech covering the importance of carbohydrates.</p>
+                        <ul class="key-list">Key Points
+                            <li class="key-point">
+                                Complex Carbs and Fiber are diet essentials
+                            </li>
+                            <li>
+                                Carbs fuel the brain
+                            </li>
+                            <li>
+                                Carbs fuel gym performance and recovery
+                            </li>
+                        </ul>
                     </div>
                     <div class="card-footer">
                         <span class="slide-label">Slide Deck (PDF)</span>
                         <div class="btn-group">
                             <a href="public/files/presentation-1.pdf" target="_blank" class="btn">View Slides</a>
                             <a href="public/files/presentation-1.pdf" download class="btn btn-outline">Download</a>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="slide-label">Outline (PDF)</span>
+                        <div class="btn-group">
+                            <a href="public/files/FSO 1.pdf" target="_blank" class="btn">View</a>
+                            <a href="public/files/FSO 1.pdf" download class="btn btn-outline">Download</a>
                         </div>
                     </div>
                 </div>
@@ -411,12 +473,30 @@
                         <span class="badge">Presentation 02</span>
                         <h3>Rust Speech</h3>
                         <p>Slides and speech covering the emergence and causes of Rust in industry.</p>
+                        <ul class="key-list">Key Points
+                            <li class="key-point">
+                                Memory and language safety
+                            </li>
+                            <li>
+                                Modern build pipeline
+                            </li>
+                            <li>
+                                Industry adoption and backing
+                            </li>
+                        </ul>
                     </div>
                     <div class="card-footer">
                         <span class="slide-label">Slide Deck (PDF)</span>
                         <div class="btn-group">
                             <a href="public/files/presentation-2.pdf" target="_blank" class="btn">View Slides</a>
                             <a href="public/files/presentation-2.pdf" download class="btn btn-outline">Download</a>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="slide-label">Outline (PDF)</span>
+                        <div class="btn-group">
+                            <a href="public/files/FSO 2.pdf" target="_blank" class="btn">View</a>
+                            <a href="public/files/FSO 2.pdf" download class="btn btn-outline">Download</a>
                         </div>
                     </div>
                 </div>
@@ -432,12 +512,30 @@
                         <span class="badge">Presentation 03</span>
                         <h3>World Models Speech</h3>
                         <p>Slides and speech covering how world models address the limitations of LLMs.</p>
+                        <ul class="key-list">Key Points
+                            <li class="key-point">
+                                LLMs and their limitations
+                            </li>
+                            <li>
+                                World model approach
+                            </li>
+                            <li>
+                                World model advantages and industry adoption
+                            </li>
+                        </ul>
                     </div>
                     <div class="card-footer">
                         <span class="slide-label">Slide Deck (PDF)</span>
                         <div class="btn-group">
                             <a href="public/files/presentation-3.pdf" target="_blank" class="btn">View Slides</a>
                             <a href="public/files/presentation-3.pdf" download class="btn btn-outline">Download</a>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="slide-label">Outline (PDF)</span>
+                        <div class="btn-group">
+                            <a href="public/files/FSO 3.pdf" target="_blank" class="btn">View</a>
+                            <a href="public/files/FSO 3.pdf" download class="btn btn-outline">Download</a>
                         </div>
                     </div>
                 </div>
@@ -453,6 +551,17 @@
                         <span class="badge">Presentation 04</span>
                         <h3>Self-Supervised Learning Speech</h3>
                         <p>Slides and speech covering how SSL works and common failure points.</p>
+                        <ul class="key-list">Key Points
+                            <li class="key-point">
+                                What is SSL and how is it implemented
+                            </li>
+                            <li>
+                                SSL failure modes
+                            </li>
+                            <li>
+                                How is SSL benefitial 
+                            </li>
+                        </ul>
                     </div>
                     <div class="card-footer">
                         <span class="slide-label">Slide Deck (PDF)</span>
@@ -488,8 +597,17 @@
                         <div class="card-footer">
                             <span class="slide-label">Slide Deck (PDF)</span>
                             <div class="btn-group">
-                                <a href="public/files/group-presentation.pdf" target="_blank" class="btn">View Fullscreen</a>
-                                <a href="public/files/group-presentation.pdf" download class="btn btn-outline">Download</a>
+                                <a href="public/files/group-presentation.pdf" target="_blank" class="btn">View
+                                    Fullscreen</a>
+                                <a href="public/files/group-presentation.pdf" download
+                                    class="btn btn-outline">Download</a>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <span class="slide-label">Outline (PDF)</span>
+                            <div class="btn-group">
+                                <a href="public/files/FSO 4.pdf" target="_blank" class="btn">View</a>
+                                <a href="public/files/FSO 4.pdf" download class="btn btn-outline">Download</a>
                             </div>
                         </div>
                     </div>
